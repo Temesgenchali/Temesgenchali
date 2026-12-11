@@ -1,16 +1,45 @@
-## Hi there 👋
 
-<!--
-**Temesgenchali/Temesgenchali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm Temesgen 👋
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Full-Stack Web Developer | Computer Science Graduate
+
+I build responsive, fast, and user-friendly web applications. Focused on solving real-world problems with clean code and modern web technologies.
+• 🌍 Location: Addis Ababa, Ethiopia.
+• 💼 Availability: Open to freelance projects & full-time remote roles
+• 📫 Contact: temesgenchali10@gmail.com | LinkedIn | https://github.com/Temesgenchali
+
+🛠️ Tech Stack
+
+• Frontend: HTML, CSS,JavaScript (ES6+), React, Tailwind CSS
+• Backend: Node.js, Express.js, REST APIs
+• Database: MongoDB, PostgreSQL
+• Tools & Deployment: Git, GitHub, Vercel, Render, Postman
+
+🚀 Featured Projects
+
+
+1. TaskFlow — Project & Task Management App
+
+A full-stack web application that helps small teams organize tasks, set deadlines, and track progress in real time.
+• Key Features: User authentication (JWT), drag-and-drop task boards, and mobile-first responsive UI.
+• Tech Used: React, Node.js, Express, MongoDB
+• Links: Live Demo | Source Code
+
+2. ShopLite — E-Commerce Storefront
+
+A fast, lightweight online store interface with cart management, product filtering, and checkout flow.
+• Key Features: Dynamic search, local storage cart persistence, and clean product pages.
+• Tech Used: JavaScript, HTML5, CSS3, Stripe API
+• Links: Live Demo | Source Code
+
+3. DevWeather — Real-Time Weather Dashboard
+
+A clean dashboard displaying current weather conditions and 5-day forecasts for any city worldwide.
+• Key Features: Live API integration, geolocation detection, and dark/light mode toggle.
+• Tech Used: JavaScript, OpenWeather API, CSS Grid
+• Links: Live Demo | Source Code
+
+🎓 Education
+
+B.Sc. in Computer Science — Mada Walabu University
