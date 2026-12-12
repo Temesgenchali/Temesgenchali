@@ -5,8 +5,11 @@ Hi, I'm Temesgen 👋
 Full-Stack Web Developer | Computer Science Graduate
 
 I build responsive, fast, and user-friendly web applications. Focused on solving real-world problems with clean code and modern web technologies.
+
 • 🌍 Location: Addis Ababa, Ethiopia.
+
 • 💼 Availability: Open to freelance projects & flll-time remote roles
+
 • 📫 Contact: temesgenchali10@gmail.com | https://www.linkedin.com/in/temesgen1 | https://github.com/Temesgenchali
 
 🛠️ Tech Stack
