@@ -13,9 +13,13 @@ I build responsive, fast, and user-friendly web applications. Focused on solving
 • 📫 Contact: temesgenchali10@gmail.com | https://www.linkedin.com/in/temesgen1 | https://github.com/Temesgenchali
 
 🛠️ Tech Stack
+
 • Frontend: HTML, CSS,JavaScript (ES6+), React, Tailwind CSS
+
 • Backend: Node.js, Express.js, REST APIs
+
 • Database: MongoDB, PostgreSQL
+
 • Tools & Deployment: Git, GitHub, Vercel, Render, Postman
 
 🚀 Featured Projects
@@ -24,22 +28,31 @@ I build responsive, fast, and user-friendly web applications. Focused on solving
 1. TaskFlow — Project & Task Management App
 
 A full-stack web application that helps small teams organize tasks, set deadlines, and track progress in real time.
+
 • Key Features: User authentication (JWT), drag-and-drop task boards, and mobile-first responsive UI.
+
 • Tech Used: React, Node.js, Express, MongoDB
+
 • Links: Live Demo | Source Code
 
 2. ShopLite — E-Commerce Storefront
 
 A fast, lightweight online store interface with cart management, product filtering, and checkout flow.
+
 • Key Features: Dynamic search, local storage cart persistence, and clean product pages.
+
 • Tech Used: JavaScript, HTML5, CSS3, Stripe API
+
 • Links: Live Demo | Source Code
 
 3. DevWeather — Real-Time Weather Dashboard
 
 A clean dashboard displaying current weather conditions and 5-day forecasts for any city worldwide.
+
 • Key Features: Live API integration, geolocation detection, and dark/light mode toggle.
+
 • Tech Used: JavaScript, OpenWeather API, CSS Grid
+
 • Links: Live Demo | Source Code
 
 🎓 Education
