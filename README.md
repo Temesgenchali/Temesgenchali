@@ -6,11 +6,17 @@ Full-Stack Web Developer | Computer Science Graduate
 
 I build responsive, fast, and user-friendly web applications. Focused on solving real-world problems with clean code and modern web technologies.
 
-• 🌍 Location: Addis Ababa, Ethiopia.
+• 🌍 Location: Burayu Oromia, Ethiopia.
 
 • 💼 Availability: Open to freelance projects & flll-time remote roles
 
-• 📫 Contact: temesgenchali10@gmail.com | https://www.linkedin.com/in/temesgen1 | https://github.com/Temesgenchali
+ 📫 Contact
+ 
+temesgenchali10@gmail.com 
+ 
+https://www.linkedin.com/in/temesgen1 
+ 
+https://github.com/Temesgenchali
 
 🛠️ Tech Stack
 
@@ -20,7 +26,7 @@ I build responsive, fast, and user-friendly web applications. Focused on solving
 
 • Database: MongoDB, PostgreSQL
 
-• Tools & Deployment: Git, GitHub, Vercel, Render, Postman
+• Tools & Deployment: Git, GitHub, Vercel, Supabase ,Postman
 
 🚀 Featured Projects
 
