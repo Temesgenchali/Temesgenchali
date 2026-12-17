@@ -1,10 +1,14 @@
 
 Hi, I'm Temesgen 👋
+Hi there, I'm Temesgen Chali 👋
 
-
-Full-Stack Web Developer | Computer Science Graduate
-
-I build responsive, fast, and user-friendly web applications. Focused on solving real-world problems with clean code and modern web technologies.
+Full Stack Web Developer & AI Builder based in Ethiopia 🇪🇹
+I build scalable web applications and explore the intersection of modern web technologies and autonomous AI systems.
+• 💻 Full Stack: React, TypeScript, Node.js, Supabase, Vercel
+• 🤖 AI & Agents: RAG Architectures, LangChain, LlamaIndex, CrewAI, Gemini API
+• 🌱 Currently Exploring: Agentic AI workflows, real-time full-stack apps, and intelligent automation
+• 🌍 Community: Active member of the tech ecosystem in Addis Ababa & Oromia (OIPA)
+• 📫 Reach out: Connect with me on LinkedIn or check out my pinned repositories below!
 
 • 🌍 Location: Burayu Oromia, Ethiopia.
 
