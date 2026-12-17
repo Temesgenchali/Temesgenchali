@@ -1,5 +1,4 @@
 
-Hi, I'm Temesgen 👋
 Hi there, I'm Temesgen Chali 👋
 
 Full Stack Web Developer & AI Builder based in Ethiopia 🇪🇹
